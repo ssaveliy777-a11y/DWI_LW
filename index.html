@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Info-Space — Платформа обмена знаниями</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/bootstrap-eduflow.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Логотип Info-Space" width="36" height="36">
+      <span class="brand-text">Info-Space<small>Платформа для обмена знаниями между профессионалами</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Главная</a>
+      <a href="info-board.html">Инфо-Доска</a>
+      <a href="settings.html">Настройки</a>
+      <a class="nav-avatar" href="profile.html" aria-label="Профиль"><img src="assets/img/avatar.svg" width="30" height="30" alt="Профиль"></a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <h1 class="hero-title" style="color: aliceblue;">Обменивайтесь знаниями с профессионалами</h1>
+      <p class="hero-sub">Присоединяйтесь к сообществу экспертов из разных областей и делитесь своим опытом.</p>
+      <a href="auth.html" class="btn btn-dark btn-lg">Зарегистрироваться</a>
+    </div>
+    <img class="hero-img" src="assets/img/hero.svg" alt="Обмен знаниями между профессионалами">
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Что вы можете делать на Info-Space</h2>
+    <div class="grid cols-3">
+      <article class="card reveal">
+        <h3>Задавать вопросы</h3>
+        <p class="card-text">Получайте ответы от экспертов в интересующих вас областях.</p>
+        <a class="btn btn-outline btn-sm mt-2" href="info-board.html">Задать вопрос</a>
+      </article>
+      <article class="card reveal">
+        <h3>Делиться опытом</h3>
+        <p class="card-text">Публикуйте статьи и делитесь своими знаниями с сообществом.</p>
+        <a class="btn btn-outline btn-sm mt-2" href="info-board.html">Создать публикацию</a>
+      </article>
+      <article class="card reveal">
+        <h3>Находить экспертов</h3>
+        <p class="card-text">Найдите профессионалов для консультаций и совместных проектов.</p>
+        <a class="btn btn-outline btn-sm mt-2" href="profile.html">Смотреть профили</a>
+      </article>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>&copy; Info-Space</div>
+    <div>Все права защищены.</div>
+    <nav class="footer-links">
+      <a href="index.html">Контакты</a>
+      <a href="index.html">Правила</a>
+      <a href="info-board.html">Карта сайта</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

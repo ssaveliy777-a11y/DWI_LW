@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Профиль — Info-Space</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/bootstrap-eduflow.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Логотип Info-Space" width="36" height="36">
+      <span class="brand-text">Info-Space<small>Платформа для обмена знаниями между профессионалами</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Главная</a>
+      <a href="info-board.html">Инфо-Доска</a>
+      <a href="settings.html">Настройки</a>
+      <a class="nav-avatar" href="profile.html" aria-label="Профиль"><img src="assets/img/avatar.svg" width="30" height="30" alt="Профиль"></a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container container-narrow">
+    <div class="card profile-header">
+      <img class="avatar-lg" src="assets/img/avatar.svg" alt="Аватар Савелия" width="96" height="96">
+      <div>
+        <h1 class="mb-0">Савелий Соколов</h1>
+        <div class="topic-meta"><span class="badge badge-primary">Программист</span><span class="muted small">На платформе с сентября 2025</span></div>
+        <p class="mb-0 mt-1">Изучаю веб-разработку, интересуюсь архитектурой приложений и обменом опытом с профессионалами.</p>
+      </div>
+    </div>
+    <div class="grid cols-3 mt-2">
+      <div class="stat-card"><span class="stat-label">Публикации</span><strong class="stat-value">24</strong></div>
+      <div class="stat-card"><span class="stat-label">Ответы</span><strong class="stat-value">156</strong></div>
+      <div class="stat-card"><span class="stat-label">Репутация</span><strong class="stat-value">892</strong></div>
+    </div>
+    <div class="card mt-3" data-tabs>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tabPosts">Публикации</button>
+        <button class="tab-btn" data-tab="tabAnswers">Ответы</button>
+        <button class="tab-btn" data-tab="tabSaved">Закладки</button>
+      </div>
+      <div class="tab-panel" id="tabPosts">
+        <a class="topic-line" href="discussion.html"><strong>Как организовать архитектуру микросервисов?</strong><span class="muted small">3 часа назад · 12 ответов</span></a>
+        <div class="topic-line"><strong>Заметки о проектировании REST API</strong><span class="muted small">неделю назад · 4 ответа</span></div>
+        <div class="topic-line"><strong>С чего начать изучение Git</strong><span class="muted small">2 недели назад · 9 ответов</span></div>
+      </div>
+      <div class="tab-panel" id="tabAnswers" hidden>
+        <div class="topic-line"><strong>Agile vs Waterfall: что выбрать для проекта?</strong><span class="muted small">ответил вчера</span></div>
+        <div class="topic-line"><strong>Тренды UI/UX дизайна в 2026 году</strong><span class="muted small">ответил 3 дня назад</span></div>
+      </div>
+      <div class="tab-panel" id="tabSaved" hidden>
+        <div class="topic-line"><strong>Введение в машинное обучение для начинающих</strong><span class="muted small">сохранено</span></div>
+        <div class="topic-line"><strong>Стратегии контент-маркетинга для B2B</strong><span class="muted small">сохранено</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>&copy; Info-Space</div>
+    <div>Все права защищены.</div>
+    <nav class="footer-links">
+      <a href="index.html">Контакты</a>
+      <a href="index.html">Правила</a>
+      <a href="info-board.html">Карта сайта</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

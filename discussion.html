@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ветка обсуждения — Info-Space</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/bootstrap-eduflow.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Логотип Info-Space" width="36" height="36">
+      <span class="brand-text">Info-Space<small>Платформа для обмена знаниями между профессионалами</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Главная</a>
+      <a href="info-board.html">Инфо-Доска</a>
+      <a href="settings.html">Настройки</a>
+      <a class="nav-avatar" href="profile.html" aria-label="Профиль"><img src="assets/img/avatar.svg" width="30" height="30" alt="Профиль"></a>
+    </nav>
+  </div>
+</header>
+
+<section class="crumbs">
+  <div class="container">
+    <ol class="breadcrumb">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="info-board.html">Инфо-Доска</a></li>
+      <li>Ветка обсуждения</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container-narrow">
+    <article class="card">
+      <h1>Как организовать архитектуру микросервисов?</h1>
+      <div class="topic-meta">
+        <span class="muted small">Автор: Иван Петров · 3 часа назад</span>
+        <span class="badge badge-primary">Программирование</span>
+        <span class="badge badge-success">Активно</span>
+      </div>
+      <p>Обсуждаем подходы к разделению монолита на микросервисы, плюсы и минусы разных паттернов. Как правильно определить границы сервисов? Какие инструменты выбрать для оркестрации? Делитесь опытом и рекомендациями.</p>
+      <div class="topic-actions">
+        <button class="btn btn-outline btn-sm like-btn" type="button">👍 24</button>
+        <button class="btn btn-outline btn-sm" type="button">💬 12 ответов</button>
+        <button class="btn btn-outline btn-sm" type="button">🔖 В закладки</button>
+      </div>
+    </article>
+
+    <h2 class="mt-3">Ответы (12)</h2>
+      <article class="card reply reveal">
+        <div class="reply-head">
+          <img src="assets/img/avatar.svg" alt="Аватар Мария Сидорова" width="40" height="40">
+          <div><strong>Мария Сидорова</strong><span class="muted small"> · 2 часа назад</span></div>
+        </div>
+        <p>Советую начать с выделения доменов по бизнес-возможностям. Используйте DDD для определения границ сервисов. API Gateway — отличный выбор для единой точки входа.</p>
+        <div class="topic-actions">
+          <button class="btn btn-outline btn-sm like-btn" type="button">👍 8</button>
+          <button class="btn btn-outline btn-sm" type="button">Ответить</button>
+        </div>
+      </article>
+      <article class="card reply reveal">
+        <div class="reply-head">
+          <img src="assets/img/avatar.svg" alt="Аватар Алексей Козлов" width="40" height="40">
+          <div><strong>Алексей Козлов</strong><span class="muted small"> · 1 час назад</span></div>
+        </div>
+        <p>Для оркестрации рекомендую посмотреть в сторону Kubernetes. Если проект небольшой, можно начать с Docker Compose. Важно не усложнять архитектуру с самого начала.</p>
+        <div class="topic-actions">
+          <button class="btn btn-outline btn-sm like-btn" type="button">👍 5</button>
+          <button class="btn btn-outline btn-sm" type="button">Ответить</button>
+        </div>
+      </article>
+      <article class="card reply reveal">
+        <div class="reply-head">
+          <img src="assets/img/avatar.svg" alt="Аватар Дмитрий Новиков" width="40" height="40">
+          <div><strong>Дмитрий Новиков</strong><span class="muted small"> · 30 минут назад</span></div>
+        </div>
+        <p>Не забудьте про мониторинг и логирование с самого начала. Без observability микросервисы превращаются в кошмар для отладки.</p>
+        <div class="topic-actions">
+          <button class="btn btn-outline btn-sm like-btn" type="button">👍 3</button>
+          <button class="btn btn-outline btn-sm" type="button">Ответить</button>
+        </div>
+      </article>
+
+    <h2 class="mt-3">Ваш ответ</h2>
+    <form data-validate novalidate>
+      <div class="form-group">
+        <label class="form-label" for="replyText">Текст ответа</label>
+        <textarea class="form-control" id="replyText" name="reply" rows="4" required placeholder="Поделитесь своим опытом..."></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Отправить ответ</button>
+      <p class="form-success" hidden>Ответ отправлен! Он появится в ветке после публикации.</p>
+    </form>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>&copy; Info-Space</div>
+    <div>Все права защищены.</div>
+    <nav class="footer-links">
+      <a href="index.html">Контакты</a>
+      <a href="index.html">Правила</a>
+      <a href="info-board.html">Карта сайта</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

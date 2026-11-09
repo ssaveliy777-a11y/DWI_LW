@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Административная панель — Info-Space</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/bootstrap-eduflow.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Логотип Info-Space" width="36" height="36">
+      <span class="brand-text">Info-Space<small>Платформа для обмена знаниями между профессионалами</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Главная</a>
+      <a href="info-board.html">Инфо-Доска</a>
+      <a href="settings.html">Настройки</a>
+      <a class="nav-avatar" href="profile.html" aria-label="Профиль"><img src="assets/img/avatar.svg" width="30" height="30" alt="Профиль"></a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head-band">
+  <div class="container">
+    <h1>Административная панель</h1>
+    <p class="muted mb-0">Управление пользователями, контентом и настройками платформы</p>
+    <div class="clock muted small mt-1">Текущее время: <span id="liveClock"></span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid cols-4">
+      <div class="stat-card"><span class="stat-label">Пользователи</span><strong class="stat-value">3 482</strong><span class="stat-hint">+124 за неделю</span></div>
+      <div class="stat-card"><span class="stat-label">Публикации</span><strong class="stat-value">1 927</strong><span class="stat-hint">+89 за неделю</span></div>
+      <div class="stat-card stat-warn"><span class="stat-label">Жалобы</span><strong class="stat-value">7</strong><span class="stat-hint">Требуют рассмотрения</span></div>
+      <div class="stat-card"><span class="stat-label">Ответы</span><strong class="stat-value">8 564</strong><span class="stat-hint">+312 за неделю</span></div>
+    </div>
+
+    <div class="card mt-3" data-tabs>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="tabUsers">Пользователи</button>
+        <button class="tab-btn" data-tab="tabContent">Контент</button>
+        <button class="tab-btn" data-tab="tabComplaints">Жалобы</button>
+        <button class="tab-btn" data-tab="tabCategories">Категории</button>
+      </div>
+
+      <div class="tab-panel" id="tabUsers">
+        <div class="panel-head"><h3 class="mb-0">Управление пользователями</h3><a href="#" class="btn btn-primary btn-sm">+ Добавить</a></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Имя</th><th>Email</th><th>Роль</th><th>Статус</th><th>Действия</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Иван Петров</td><td>ivan@example.com</td><td>Пользователь</td><td><span class="badge badge-success">Активен</span></td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Бан</button></td></tr>
+              <tr><td>2</td><td>Мария Сидорова</td><td>maria@example.com</td><td>Модератор</td><td><span class="badge badge-success">Активен</span></td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Бан</button></td></tr>
+              <tr><td>3</td><td>Алексей Козлов</td><td>alex@example.com</td><td>Пользователь</td><td><span class="badge badge-danger">Заблокирован</span></td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-warn btn-sm">Разбан</button></td></tr>
+              <tr><td>4</td><td>Дмитрий Новиков</td><td>dmitry@example.com</td><td>Администратор</td><td><span class="badge badge-success">Активен</span></td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Бан</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tabContent" hidden>
+        <div class="panel-head"><h3 class="mb-0">Управление контентом</h3></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Заголовок</th><th>Автор</th><th>Дата</th><th>Статус</th><th>Действия</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Как организовать архитектуру микросервисов?</td><td>Иван Петров</td><td>05.10.2026</td><td><span class="badge badge-success">Опубликован</span></td><td class="table-actions"><button class="btn btn-outline btn-sm">Скрыть</button><button class="btn btn-danger btn-sm">Удалить</button></td></tr>
+              <tr><td>2</td><td>Тренды UI/UX дизайна в 2026 году</td><td>Мария Сидорова</td><td>05.10.2026</td><td><span class="badge badge-success">Опубликован</span></td><td class="table-actions"><button class="btn btn-outline btn-sm">Скрыть</button><button class="btn btn-danger btn-sm">Удалить</button></td></tr>
+              <tr><td>3</td><td>Стратегии контент-маркетинга для B2B</td><td>Алексей Козлов</td><td>04.10.2026</td><td><span class="badge badge-warn">На модерации</span></td><td class="table-actions"><button class="btn btn-primary btn-sm">Одобрить</button><button class="btn btn-outline btn-sm">Отклонить</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tabComplaints" hidden>
+        <div class="panel-head"><h3 class="mb-0">Жалобы пользователей</h3></div>
+        <article class="complaint">
+          <h4>Жалоба на ответ в теме «Agile vs Waterfall»</h4>
+          <span class="muted small">2 часа назад</span>
+          <p class="mb-1"><strong>Причина:</strong> спам в ответе<br><strong>От:</strong> Дмитрий Новиков · <strong>На:</strong> пользователь Алексей Козлов</p>
+          <div class="topic-actions"><button class="btn btn-primary btn-sm">Принять</button><button class="btn btn-outline btn-sm">Отклонить</button></div>
+        </article>
+        <article class="complaint">
+          <h4>Жалоба на тему «Введение в машинное обучение»</h4>
+          <span class="muted small">5 часов назад</span>
+          <p class="mb-1"><strong>Причина:</strong> некорректное содержание<br><strong>От:</strong> Мария Сидорова · <strong>На:</strong> пользователь Елена Васильева</p>
+          <div class="topic-actions"><button class="btn btn-primary btn-sm">Принять</button><button class="btn btn-outline btn-sm">Отклонить</button></div>
+        </article>
+      </div>
+
+      <div class="tab-panel" id="tabCategories" hidden>
+        <div class="panel-head"><h3 class="mb-0">Категории</h3><a href="#" class="btn btn-primary btn-sm">+ Добавить</a></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Название</th><th>Кол-во тем</th><th>Действия</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Программирование</td><td>642</td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Удал.</button></td></tr>
+              <tr><td>2</td><td>Дизайн</td><td>318</td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Удал.</button></td></tr>
+              <tr><td>3</td><td>Маркетинг</td><td>274</td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Удал.</button></td></tr>
+              <tr><td>4</td><td>Менеджмент</td><td>198</td><td class="table-actions"><button class="btn btn-outline btn-sm">Изм.</button><button class="btn btn-danger btn-sm">Удал.</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>&copy; Info-Space</div>
+    <div>Все права защищены.</div>
+    <nav class="footer-links">
+      <a href="index.html">Контакты</a>
+      <a href="index.html">Правила</a>
+      <a href="info-board.html">Карта сайта</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

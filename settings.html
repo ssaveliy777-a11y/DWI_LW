@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Настройки — Info-Space</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/bootstrap-eduflow.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Логотип Info-Space" width="36" height="36">
+      <span class="brand-text">Info-Space<small>Платформа для обмена знаниями между профессионалами</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Главная</a>
+      <a href="info-board.html">Инфо-Доска</a>
+      <a href="settings.html">Настройки</a>
+      <a class="nav-avatar" href="profile.html" aria-label="Профиль"><img src="assets/img/avatar.svg" width="30" height="30" alt="Профиль"></a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1>Настройки</h1>
+    <p class="muted mb-2">Управление профилем, уведомлениями и предпочтениями</p>
+    <div class="settings-layout" data-tabs>
+      <aside class="card settings-nav" role="tablist">
+        <button class="tab-btn active" data-tab="setProfile">Профиль</button>
+        <button class="tab-btn" data-tab="setNotify">Уведомления</button>
+        <button class="tab-btn" data-tab="setPrivacy">Приватность</button>
+        <button class="tab-btn" data-tab="setLook">Внешний вид</button>
+      </aside>
+      <div class="settings-content">
+        <div class="card tab-panel" id="setProfile">
+          <h3>Профиль</h3>
+          <form data-validate novalidate>
+            <div class="form-group"><label class="form-label" for="setName">Имя</label><input class="form-control" id="setName" value="Савелий Соколов" required></div>
+            <div class="form-group"><label class="form-label" for="setEmail">Email</label><input class="form-control" id="setEmail" type="email" value="savely@example.com" required autocomplete="email"></div>
+            <div class="form-group"><label class="form-label" for="setBio">О себе</label><textarea class="form-control" id="setBio" rows="3">Студент, интересуюсь веб-разработкой и обменом опытом.</textarea></div>
+            <button class="btn btn-primary" type="submit">Сохранить</button>
+            <p class="form-success" hidden>Изменения сохранены.</p>
+          </form>
+        </div>
+        <div class="card tab-panel" id="setNotify" hidden>
+          <h3>Уведомления</h3>
+          <form data-validate novalidate>
+            <label class="form-check"><input type="checkbox" checked> Ответы на мои темы</label>
+            <label class="form-check"><input type="checkbox" checked> Новые публикации в избранных категориях</label>
+            <label class="form-check"><input type="checkbox"> Еженедельная подборка статей</label>
+            <label class="form-check"><input type="checkbox"> Личные сообщения</label>
+            <button class="btn btn-primary mt-1" type="submit">Сохранить</button>
+            <p class="form-success" hidden>Настройки уведомлений сохранены.</p>
+          </form>
+        </div>
+        <div class="card tab-panel" id="setPrivacy" hidden>
+          <h3>Приватность</h3>
+          <form data-validate novalidate>
+            <label class="form-check"><input type="radio" name="visibility" checked> Показывать профиль всем пользователям</label>
+            <label class="form-check"><input type="radio" name="visibility"> Показывать профиль только зарегистрированным</label>
+            <label class="form-check"><input type="checkbox"> Скрывать мой email в обсуждениях</label>
+            <label class="form-check"><input type="checkbox" checked> Разрешить приглашения в совместные проекты</label>
+            <button class="btn btn-primary mt-1" type="submit">Сохранить</button>
+            <p class="form-success" hidden>Настройки приватности сохранены.</p>
+          </form>
+        </div>
+        <div class="card tab-panel" id="setLook" hidden>
+          <h3>Внешний вид</h3>
+          <form data-validate novalidate>
+            <div class="form-group">
+              <label class="form-label" for="setTheme">Тема оформления</label>
+              <select class="form-control" id="setTheme">
+                <option>Светлая</option>
+                <option>Тёмная</option>
+                <option>Как в системе</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="setLang">Язык интерфейса</label>
+              <select class="form-control" id="setLang">
+                <option>Русский</option>
+                <option>English</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit">Сохранить</button>
+            <p class="form-success" hidden>Настройки внешнего вида сохранены.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>&copy; Info-Space</div>
+    <div>Все права защищены.</div>
+    <nav class="footer-links">
+      <a href="index.html">Контакты</a>
+      <a href="index.html">Правила</a>
+      <a href="info-board.html">Карта сайта</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Инфо-Доска — Info-Space</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/bootstrap-eduflow.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Логотип Info-Space" width="36" height="36">
+      <span class="brand-text">Info-Space<small>Платформа для обмена знаниями между профессионалами</small></span>
+    </a>
+    <button class="burger" type="button" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Главная</a>
+      <a href="info-board.html">Инфо-Доска</a>
+      <a href="settings.html">Настройки</a>
+      <a class="nav-avatar" href="profile.html" aria-label="Профиль"><img src="assets/img/avatar.svg" width="30" height="30" alt="Профиль"></a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="page-head">
+      <div>
+        <h1>Инфо-Доска</h1>
+        <p class="muted mb-0">Лента вопросов, статей и обсуждений от сообщества профессионалов</p>
+      </div>
+      <a href="auth.html" class="btn btn-primary">+ Создать тему</a>
+    </div>
+    <div class="toolbar">
+      <input id="searchInput" class="form-control" type="search" placeholder="Поиск по темам и статьям...">
+      <select id="categoryFilter" class="form-control">
+        <option value="all">Все категории</option>
+        <option>Программирование</option>
+        <option>Дизайн</option>
+        <option>Маркетинг</option>
+        <option>Менеджмент</option>
+      </select>
+    </div>
+    <h2 class="mb-2">Последние публикации</h2>
+    <div class="grid">
+      <a class="card topic-card searchable reveal" href="discussion.html" data-category="Программирование">
+        <h3>Как организовать архитектуру микросервисов?</h3>
+        <div class="topic-meta"><span class="badge badge-primary">Программирование</span><span class="muted small">3 часа назад</span></div>
+        <p class="card-text">Обсуждаем подходы к разделению монолита на микросервисы, плюсы и минусы разных паттернов.</p>
+        <div class="topic-meta muted small"><span>Автор: Иван Петров</span><span>·</span><span>Ответов: 12</span></div>
+      </a>
+      <a class="card topic-card searchable reveal" href="discussion.html" data-category="Дизайн">
+        <h3>Тренды UI/UX дизайна в 2026 году</h3>
+        <div class="topic-meta"><span class="badge badge-primary">Дизайн</span><span class="muted small">5 часов назад</span></div>
+        <p class="card-text">Делимся наблюдениями о том, какие дизайнерские решения набирают популярность.</p>
+        <div class="topic-meta muted small"><span>Автор: Мария Сидорова</span><span>·</span><span>Ответов: 8</span></div>
+      </a>
+      <a class="card topic-card searchable reveal" href="discussion.html" data-category="Маркетинг">
+        <h3>Стратегии контент-маркетинга для B2B</h3>
+        <div class="topic-meta"><span class="badge badge-primary">Маркетинг</span><span class="muted small">1 день назад</span></div>
+        <p class="card-text">Какие форматы контента работают лучше всего в B2B-сегменте и как измерять их эффективность.</p>
+        <div class="topic-meta muted small"><span>Автор: Алексей Козлов</span><span>·</span><span>Ответов: 5</span></div>
+      </a>
+      <a class="card topic-card searchable reveal" href="discussion.html" data-category="Менеджмент">
+        <h3>Agile vs Waterfall: что выбрать для проекта?</h3>
+        <div class="topic-meta"><span class="badge badge-primary">Менеджмент</span><span class="muted small">2 дня назад</span></div>
+        <p class="card-text">Сравниваем методологии управления проектами и обсуждаем, в каких случаях каждая из них уместна.</p>
+        <div class="topic-meta muted small"><span>Автор: Дмитрий Новиков</span><span>·</span><span>Ответов: 23</span></div>
+      </a>
+      <a class="card topic-card searchable reveal" href="discussion.html" data-category="Программирование">
+        <h3>Введение в машинное обучение для начинающих</h3>
+        <div class="topic-meta"><span class="badge badge-primary">Программирование</span><span class="muted small">3 дня назад</span></div>
+        <p class="card-text">Базовые понятия и термины машинного обучения, с чего начать изучение, рекомендуемые ресурсы.</p>
+        <div class="topic-meta muted small"><span>Автор: Елена Васильева</span><span>·</span><span>Ответов: 17</span></div>
+      </a>
+    </div>
+    <nav class="pagination mt-3">
+      <a href="#" class="page">Назад</a>
+      <a href="#" class="page active">1</a>
+      <a href="#" class="page">2</a>
+      <a href="#" class="page">3</a>
+      <a href="#" class="page">Вперёд</a>
+    </nav>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>&copy; Info-Space</div>
+    <div>Все права защищены.</div>
+    <nav class="footer-links">
+      <a href="index.html">Контакты</a>
+      <a href="index.html">Правила</a>
+      <a href="info-board.html">Карта сайта</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
